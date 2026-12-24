@@ -1,6 +1,6 @@
 # Smart Environmental Monitoring
 
-Team: environment-monitoring-team-01
+Team: environment-monitoring-team-8
 Role: Team leader / owner (NiloyTheSpd)
 
 ## Configuration file

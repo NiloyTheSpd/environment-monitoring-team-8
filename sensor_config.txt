@@ -1,8 +1,8 @@
 Project: Environmental Monitoring
 Sampling Interval: 10 seconds
 Data Transmission: WiFi
-Temperature Sensor: Enabled
-AQI Sensor: Disabled
+Temperature Sensor: Enable
+AQI Sensor: Disable
 Display Mode: Local
 Humidity Sensor: Disabled
 Data Storage: Local

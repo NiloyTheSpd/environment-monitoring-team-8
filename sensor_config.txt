@@ -6,4 +6,4 @@ AQI Sensor: Disabled
 Display Mode: Local
 Humidity Sensor: Disabled
 Data Storage: Local
-Alert System: Disabled
+Alert System: Enabled

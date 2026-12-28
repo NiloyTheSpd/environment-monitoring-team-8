@@ -3,7 +3,7 @@ Sampling Interval: 10 seconds
 Data Transmission: WiFi
 Temperature Sensor: Enabled
 AQI Sensor: Disabled
-Display Mode: Local
+Display Mode: Remote
 Humidity Sensor: Disabled
 Data Storage: Local
 Alert System: Disabled
